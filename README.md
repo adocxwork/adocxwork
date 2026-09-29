@@ -1,112 +1,115 @@
 <div align="center">
 
-# Aditya Gupta
-**Backend Engineer · Java & Spring Boot · DSA**
+# Hi there, I'm Aditya 👋
+### **Software Engineer specializing in Distributed Backend Systems & Architecture**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adocxwork/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adocxwork)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/adocxwork)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://adocxwork.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adocxwork/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/adocxwork)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/adocxwork)
 
+</div>
+
+<br/>
+
+I design and build resilient backend systems—event-driven architectures, highly concurrent APIs, and fault-tolerant microservices—with an uncompromising emphasis on clean code, system performance, and scalability. My engineering philosophy focuses on solving hard problems like **race conditions, database connection exhaustion, idempotency,** and **cache invalidation** under heavy load.
+
+---
+
+## 🚀 Featured Projects
+
+<table bordercolor="#30363d">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🔗 Linkly</h3>
+      <p align="center"><i>Enterprise-Grade Creator Identity Platform</i></p>
+      <div align="center">
+        <a href="https://linkly-plum.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-success?style=for-the-badge&logo=vercel" alt="Live Demo" /></a>
+        <a href="https://github.com/adocxwork/linkly"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" alt="Source Code" /></a>
+      </div>
+      <br/>
+      A highly scalable, distributed platform engineered to handle unpredictable viral traffic surges without database degradation. Built with <b>Java 21</b> and <b>Spring Boot 3</b>, it utilizes an <b>Event-Driven Analytics Engine</b> via <b>Redis Streams</b> to completely decouple heavy analytical writes from the critical read-path. Features sub-millisecond read latencies backed by <b>Upstash Redis</b>, robust circuit-breaker fallbacks, JWT-secured APIs via HTTP Bearer headers, and dynamic in-memory rate limiting using <b>Bucket4j</b>.
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🛡️ Resilient Checkout API</h3>
+      <p align="center"><i>Fault-Tolerant Distributed Checkout Engine</i></p>
+      <div align="center">
+        <a href="https://github.com/adocxwork/resilient-checkout-api"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" alt="Source Code" /></a>
+      </div>
+      <br/>
+      An advanced order processing API designed to systematically solve critical distributed e-commerce challenges during high-concurrency checkout operations. Defends against duplicate billing via strict <b>Idempotency Keys</b>, prevents inventory overselling via <b>Pessimistic Locking (SELECT ... FOR UPDATE)</b>, mitigates cascading gateway failures via <b>Resilience4j Circuit Breakers</b>, and prevents connection pool exhaustion by strictly decoupling network calls from database transactions.
+    </td>
+  </tr>
+  <tr></tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center">🛠️ mgit</h3>
+      <p align="center"><i>Miniature Version Control System (Built in Go)</i></p>
+      <div align="center">
+        <a href="https://github.com/adocxwork/minigit"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github" alt="Source Code" /></a>
+      </div>
+      <br/>
+      A fully functional, educational version control system built entirely from scratch to demonstrate core Git internals. Implements <b>content-addressable storage (SHA-1 blobs)</b>, a staging area, a directed acyclic graph (DAG) commit history, and branching. Features a custom <b>intelligent 3-way merge algorithm</b> that detects common ancestors, resolves changes, and generates standard conflict markers. Includes a sleek, reactive Web GUI built with React, compiled and <b>embedded directly into the Go binary</b> using <code>//go:embed</code>.
+    </td>
+  </tr>
+</table>
+
+---
+
+## ⚡ Tech Stack
+
+<div align="center">
+  <table bordercolor="#30363d">
+    <tr>
+      <td width="25%" align="center"><b>Core</b></td>
+      <td width="25%" align="center"><b>Backend Frameworks & Tools</b></td>
+      <td width="25%" align="center"><b>Databases & Messaging</b></td>
+      <td width="25%" align="center"><b>DevOps & Deployment</b></td>
+    </tr>
+    <tr></tr>
+    <tr>
+      <td align="center">
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" /><br/><br/>
+        <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" /><br/><br/>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+      </td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" /><br/><br/>
+        <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" /><br/><br/>
+        <img src="https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white" /><br/><br/>
+        <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white" />
+      </td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" /><br/><br/>
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /><br/><br/>
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" /><br/><br/>
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+      </td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /><br/><br/>
+        <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" /><br/><br/>
+        <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" /><br/><br/>
+        <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" />
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
 
-## About
-
-Final-year Computer Science & Engineering student specializing in backend systems development.
-
-I design and build scalable backend architectures — RESTful services, database-driven systems, and API layers — with a strong emphasis on clean design and performance. My work is grounded in solid fundamentals across data structures, algorithms, and core CS theory. My latest projects, **Linkly** and **Resilient Checkout API**, demonstrate production-grade system design handling high throughput and concurrency.
-
-Ranked **Knight tier** on LeetCode, top **4.23%** globally.
-
-Currently targeting roles in **Backend Engineering**.
-
----
-
-## Featured Projects
-
-### 🔗 [Linkly](https://github.com/adocxwork/linkly) — Enterprise-Grade Creator Identity Platform
-[![Live](https://img.shields.io/badge/Live-success?style=flat-square&logo=vercel)](https://linkly-plum.vercel.app/) [![Spring Boot](https://img.shields.io/badge/Spring_Boot-3-6DB33F?style=flat-square&logo=spring)](https://github.com/adocxwork/linkly) [![Redis](https://img.shields.io/badge/Redis-Streams-DC382D?style=flat-square&logo=redis)](https://github.com/adocxwork/linkly) [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791?style=flat-square&logo=postgresql)](https://github.com/adocxwork/linkly)
-
-A highly scalable, distributed platform engineered to handle unpredictable viral traffic surges. Built with Java 21, Spring Boot, and an Event-Driven Analytics Engine using Redis Streams to decouple heavy writes from critical read-paths. Features sub-millisecond read latencies with Upstash Redis, Bucket4j rate limiting, Flyway migrations, and strict JWT security routed via a Vercel Edge Reverse Proxy.
-
-**[Live Demo →](https://linkly-plum.vercel.app/)** &nbsp;·&nbsp; **[Source →](https://github.com/adocxwork/linkly)**
-
----
-
-### 🛡️ [Resilient Checkout API](https://github.com/adocxwork/resilient-checkout-api) — Fault-Tolerant Distributed Checkout Engine
-[![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.3-6DB33F?style=flat-square&logo=spring)](https://github.com/adocxwork/resilient-checkout-api) [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-336791?style=flat-square&logo=postgresql)](https://github.com/adocxwork/resilient-checkout-api) [![Resilience4j](https://img.shields.io/badge/Resilience4j-Circuit_Breaker-red?style=flat-square)](https://github.com/adocxwork/resilient-checkout-api)
-
-An order processing API designed to systematically solve critical distributed e-commerce challenges during concurrent checkout operations. Built with Spring Boot and PostgreSQL to defend against duplicate billing via idempotent operations, inventory overselling via pessimistic locking (`SELECT ... FOR UPDATE`), cascading gateway failures via Resilience4j circuit breakers, and inconsistent states via background state machine reconciliation.
-
-**[Source →](https://github.com/adocxwork/resilient-checkout-api)**
-
----
-
-## Tech Stack
-
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Backend & Frameworks**
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white)
-
-**Databases & Messaging**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-**Tools & Deploy**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white)
-
----
-
-## Competitive Programming
-
-| Platform | Profile |
-|---|---|
-| LeetCode | [leetcode.com/u/adocxwork](https://leetcode.com/u/adocxwork) — 458+ solved · Knight tier · Top 4.23% globally |
-| Codolio | [codolio.com/profile/adocxwork](https://codolio.com/profile/adocxwork) |
-| GeeksforGeeks | [geeksforgeeks.org/user/adocxwork](https://www.geeksforgeeks.org/user/adocxwork/) |
-| CodeChef | [codechef.com/users/adocxwork](https://www.codechef.com/users/adocxwork) |
-
----
-
-## Highlights
+## 🏆 Achievements & Problem Solving
 
 - ♞ **Knight Tier on LeetCode** — 458+ problems solved, Contest Rating 1,916, top 4.23% of 883,546+ global competitors
-- 🚀 **Linkly** — Event-driven, distributed enterprise platform handling high throughput
-- 🛡️ **Resilient Checkout API** — Fault-tolerant, concurrent order engine with pessimistic locking and circuit breakers
 - 🏆 **Flipkart GRiD 6.0 (2024)** — Competed among 4,84,300 participants
 - 🏆 **Adobe India Hackathon (2025)** — Competed among 2,62,261 candidates
-
----
-
-## Let's Connect
-
-I'm open to backend engineering roles, technical discussions, open source collaboration, and connecting with engineers and founders building interesting things.
-
-**adityagupta.ac@gmail.com** · [LinkedIn](https://www.linkedin.com/in/adocxwork/) · [X](https://x.com/adocxwork)
+- 👨‍💻 **Other Platforms:** [Codolio](https://codolio.com/profile/adocxwork) | [GeeksforGeeks](https://www.geeksforgeeks.org/user/adocxwork/) | [CodeChef](https://www.codechef.com/users/adocxwork)
 
 ---
 
 <div align="center">
-<sub>📍 Varanasi, Uttar Pradesh, India</sub>
+  
+  <p>I'm open to backend engineering roles, technical discussions, open source collaboration, and connecting with engineers and founders building interesting things.</p>
+  <b>adityagupta.ac@gmail.com</b>
+  <br/><br/>
+  <sub>📍 Jaunpur, Uttar Pradesh, India – 223101</sub>
 </div>
