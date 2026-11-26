@@ -30,7 +30,7 @@ I write backends in **Java / Spring Boot** and **Go**, treat **PostgreSQL** as t
 ```yaml
 focus:     [backend systems, concurrency, data correctness, failure recovery]
 languages: [Java, Go, Python]
-currently: B.Tech CSE @ JUET  (class of '27)
+shipped:   [Linkly (live), Resilient Checkout API, MiniGit]
 believes:  "If it isn't idempotent, it isn't finished."
 ```
 
@@ -74,7 +74,11 @@ A full-stack platform where creators publish a public profile, mint short links 
 - **Revocable, account-scoped auth.** JWTs are validated against account UUID, token version, and state, so a recycled username can never inherit an old account's access.
 - **Stable cursor pagination** on `(created_at, id)` with a composite index, and GeoIP enrichment batched *outside* the write transaction so a flaky provider can't block a click.
 
-**Proof:** ✅ 68 backend tests (integration against a real PostgreSQL) · ✅ CI deliberately runs the suite **without Redis** to exercise the fallback path · ✅ end-to-end smoke test over TLS Redis → live GeoJS → PostgreSQL → ACK
+<sub><b>VERIFIED BY</b></sub>
+
+- **68 backend tests**, integration-tested against a real PostgreSQL
+- **CI runs the suite with Redis switched off**, so the fallback path is proven on every push
+- **End-to-end smoke run:** TLS Redis → live GeoJS → PostgreSQL → ACK
 
 <details>
 <summary><b>🔍 How a click travels through the system</b></summary>
@@ -114,7 +118,10 @@ Buyers retry. Buyers race. Payments succeed while the response vanishes. This se
 - **Compensation done right.** Confirmed declines restore stock in the same transaction that marks the order `FAILED` — exactly once, even under concurrent finalizers.
 - **The database enforces the rules too:** uniqueness on idempotency keys, non-negative inventory, valid state transitions — all versioned with Flyway.
 
-**Proof:** ✅ 14 tests (11 PostgreSQL integration) covering last-unit contention, concurrent replays, customer isolation and recovery · ✅ Docker smoke test: API killed mid-payment → restarted → order settled `PAID` with the original reference
+<sub><b>VERIFIED BY</b></sub>
+
+- **14 tests, 11 of them PostgreSQL integration:** last-unit contention, concurrent replays, customer isolation, recovery
+- **Crash drill in Docker:** API stopped mid-payment → restarted → order settled `PAID` with the original reference
 
 <details>
 <summary><b>🔍 The lost-response recovery, step by step</b></summary>
@@ -161,7 +168,10 @@ Built to understand Git by rebuilding its core: content-addressed storage, a sta
 - **Checkout that can't eat your work** — detects untracked collisions, verifies incoming blobs, keeps backups for rollback.
 - **One engine, two interfaces** — the dashboard and CLI share the same core under one repository lock; the local API binds to loopback and validates host and origin.
 
-**Proof:** ✅ 13 Go tests across engine + HTTP API · ✅ CI lints/builds the frontend, tests and vets Go, and builds the embedded binary on **Linux and Windows**
+<sub><b>VERIFIED BY</b></sub>
+
+- **13 Go tests** across the core engine and HTTP API
+- **Cross-platform CI:** lints and builds the frontend, tests and vets Go, and builds the embedded binary on Linux and Windows
 
 <details>
 <summary><b>🔍 How the three-way merge decides</b></summary>
